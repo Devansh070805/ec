@@ -1,0 +1,13 @@
+rep 0: pilot 23.2 -> 12.0 h | company 17.26 -> 14.37 | control(new arm) 24.4 vs old 24.1  (3s)
+rep 1: pilot 22.3 -> 11.3 h | company 16.88 -> 14.04 | control(new arm) 24.7 vs old 24.5  (8s)
+rep 2: pilot 23.1 -> 11.8 h | company 17.06 -> 14.19 | control(new arm) 24.3 vs old 24.3  (12s)
+rep 3: pilot 22.6 -> 11.3 h | company 17.09 -> 14.16 | control(new arm) 23.9 vs old 23.4  (17s)
+rep 4: pilot 23.0 -> 11.6 h | company 16.97 -> 14.03 | control(new arm) 22.7 vs old 22.7  (22s)
+rep 5: pilot 22.9 -> 11.6 h | company 17.11 -> 14.17 | control(new arm) 23.4 vs old 23.2  (27s)
+rep 6: pilot 22.9 -> 11.7 h | company 17.15 -> 14.26 | control(new arm) 22.4 vs old 22.4  (31s)
+rep 7: pilot 22.6 -> 11.8 h | company 16.95 -> 14.14 | control(new arm) 23.5 vs old 23.3  (36s)
+
+PILOT categories (Other + VPN), weeks 3-6 of go-live, 8 independent streams
+  old process      22.82 h   new pipeline 11.63 h   saving 11.18 h [11.04, 11.33]
+  company weighted 17.06 -> 14.17 h; simple 18.65 -> 16.20 h
+  wrong-team rate  39.6% -> 1.0%   repeat 23.3% -> 12.8%

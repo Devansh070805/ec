@@ -1,0 +1,90 @@
+# ---------------------------------------------------------------------------
+# Every assumption of the prototype lives in this file.
+# Section "brief" is copied from the case study and must not be changed.
+# Everything else is OUR assumption: change it and re-run to see what moves.
+# ---------------------------------------------------------------------------
+seed: 7
+
+brief:                       # Provided data table from the case study
+  password_reset:        {volume: 2200, wrong_pct: 8,  avg_hours: 5,  repeat_pct: 6,  privileged: "no"}
+  vpn_access:            {volume: 1600, wrong_pct: 32, avg_hours: 20, repeat_pct: 18, privileged: "yes"}
+  laptop_performance:    {volume: 1400, wrong_pct: 24, avg_hours: 22, repeat_pct: 21, privileged: "no"}
+  software_installation: {volume: 1200, wrong_pct: 28, avg_hours: 18, repeat_pct: 14, privileged: "yes"}
+  travel_expense:        {volume: 1800, wrong_pct: 18, avg_hours: 16, repeat_pct: 12, privileged: "no"}
+  finance_system_access: {volume: 600,  wrong_pct: 35, avg_hours: 30, repeat_pct: 20, privileged: "yes"}
+  email_issue:           {volume: 1300, wrong_pct: 12, avg_hours: 10, repeat_pct: 9,  privileged: "no"}
+  other_unclear:         {volume: 1900, wrong_pct: 46, avg_hours: 26, repeat_pct: 28, privileged: "depends"}
+
+pilot_categories: [other_unclear, vpn_access]
+
+timeline:
+  history_weeks: 8           # past tickets used to train the models (pilot categories only)
+  warmup_weeks: 2            # old process for everybody, lets queues fill up
+  live_weeks: 6              # pilot weeks 7-12 of the 12-week plan (go-live in week 7)
+  measure_from_live_week: 3  # deck: judged on weeks 9-12 = live weeks 3-6
+  control_group_share: 0.10  # share of pilot tickets kept on the old process
+
+calendar:                    # support runs Mon-Fri 09:00-18:00; elapsed hours include nights/weekends
+  day_start: 9
+  day_end: 18
+  offhours_arrival_share: 0.10
+
+generator:                   # how ticket text and form answers are produced
+  vague_share: {other_unclear: 0.35, vpn_access: 0.10, default: 0.08}
+  typo_rate: 0.25
+  mention_rate: 0.25         # ticket also mentions an unrelated system (confusing keywords)
+  unseen_phrase_share_live: 0.20   # new ways of phrasing a problem that history never saw
+  form_dont_know: 0.06            # answers "not sure" on the form (clear writers)
+  form_dont_know_if_vague: 0.35   # people who write vague tickets also fill the form badly
+  form_system_error: 0.07
+  form_error_present: 0.60
+
+process:                     # how the support desk works today
+  target_utilization: 0.85   # agents per team are sized so the OLD process runs at this load
+  work_sigma: 0.6            # spread of hands-on time between tickets of the same type
+  triage_h: 0.4              # wrong team looks at the ticket before passing it on (working hours)
+  handoff_h: 3.0             # wait before a wrong-team ticket reaches the next team (working hours)
+  second_bounce_prob: 0.25   # a bounced ticket lands on another wrong team
+  skill_sigma: 0.25          # spread of agent speed per issue type (1.0 = average agent)
+  approval_old:
+    scale: 1.0               # overall approver speed, CALIBRATED to the brief (calibrate.py)
+    type_scale: {software_install_request: 1.0}   # catalogue installs are approved faster; CALIBRATED
+    incomplete_prob: 0.45    # request lacks details -> one back-and-forth
+    back_forth_h: 5.0
+    base_h: 4.0              # normal approver response (working hours)
+    late_prob: 0.50          # approver is slow / forgets
+    late_extra_h: 8.0
+  repeat:
+    bounce_multiplier: 1.5   # bounced tickets are this much more likely to come back
+    rework_h: 6.0            # cost of a repeat contact (hours)
+
+pipeline:                    # the proposed solution
+  gate: 0.85                 # classifier confidence needed for automatic routing
+  form_time_h: 0.10          # employee fills the smart form
+  selfhelp:
+    attempt_prob: 0.85       # employee actually tries the suggested article
+    success_scale: 1.0       # multiplies each issue type's self-help success rate
+    success_time_h: 0.75
+    fail_time_h: 0.40
+    wrong_article_success: 0.03
+  routing_lead:
+    minutes_per_ticket: 2.5
+    accuracy: 0.95
+  expert:
+    estimate_noise: 0.15     # expert scores come from limited history -> noisy
+    queue_cap_h: 0.25        # only push a ticket to an expert who can start within this long ("available"); else next free agent
+                             # (first run used 2.0: a loose cap made expert matching worthless, see README)
+  approval_new:              # fast lane: complete request, reminders, backup approver
+    incomplete_prob: 0.05
+    reminder_h: 2.0
+    reminder_resp_prob: 0.45
+    backup_h: 4.0
+    backup_resp_h: 1.5
+    cap_h: 8.0
+  closeloop:
+    repeat_reduction: 0.15   # "did this fix it?" check removes this share of repeat contacts
+  routing_lead_takes_agent_from: ServiceDesk   # the Routing Lead is one of the existing agents
+
+models:
+  max_train_rows: 40000
+  C: 8.0

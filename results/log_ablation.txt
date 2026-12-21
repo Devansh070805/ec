@@ -1,0 +1,19 @@
+ablation rep 0 done
+ablation rep 1 done
+ablation rep 2 done
+ablation rep 3 done
+configuration                               pilot mean h  eff. h (+repeats)  wrong-team
+old process                                        22.80              24.22       40.1%
++ routing                                          17.05              17.97        1.2%
++ selfhelp                                         15.76              16.68        1.1%
++ expert                                           13.87              14.79        1.1%
++ approval                                          9.92              10.84        1.1%
++ closeloop                                         9.92              10.70        1.1%
+full without routing                               14.59              15.71       31.5%
+full without selfhelp                              10.83              11.61        1.2%
+full without expert                                11.80              12.58        1.1%
+full without approval                              13.87              14.65        1.1%
+full without closeloop                              9.92              10.84        1.1%
+do-nothing (all components off)                    22.80              24.22       40.1%
+perfect routing oracle (full pipeline)              9.37              10.14        0.0%
+perfect routing only                               16.86              17.76        0.0%

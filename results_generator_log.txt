@@ -1,0 +1,26 @@
+== HISTORY (pilot categories, seen phrasing only)
+28,117 tickets over 8 weeks
+category                  wk vol  (brief)  wrong%  (brief)  vague%  privil%
+vpn_access                  1607     1600    31.4       32    10.0     23.9
+other_unclear               1908     1900    45.9       46    35.4     17.1
+
+== SIMULATION STREAM (all categories; text for pilot categories)
+96,057 tickets over 8 weeks
+category                  wk vol  (brief)  wrong%  (brief)  vague%  privil%
+software_installation       1182     1200    27.7       28     7.8     48.8
+travel_expense              1812     1800    18.3       18     7.9      0.0
+email_issue                 1315     1300    11.5       12     7.9      9.5
+vpn_access                  1582     1600    32.3       32     9.9     24.0
+password_reset              2200     2200     7.7        8     7.9      0.0
+other_unclear               1910     1900    46.9       46    34.9     17.7
+finance_system_access        600      600    33.9       35     8.3     67.0
+laptop_performance          1406     1400    23.6       24     8.0      0.0
+overall wrong-team share: 24.3%  (brief: 2,924/12,000 = 24.4%)
+
+example tickets:
+  [other_unclear -> truth: laptop_slow/Endpoint] 'Hi, everything takes ages to load on my laptop. Please advise.' | form: laptop, 'Not responding'
+  [other_unclear -> truth: finance_access_request/BusinessApps] 'issue with access. Urgent!' | form: finance, 'Access denied 403 finance'
+  [other_unclear -> truth: finance_access_request/BusinessApps] 'Hi, please extend my finance system access to the new cost centre. I recently got a new phone.' | form: finance, 'Access denied 403 finance'
+  [other_unclear -> truth: email_sync_issue/Messaging] 'Dear support, mailbox shows disconnected in outlook.' | form: account, ''
+  [other_unclear -> truth: mailbox_full/Messaging] 'Hello, mailbox limit warning every day. Please advise. Regards' | form: email, 'Mailbox quota exceeded'
+  [vpn_access -> truth: vpn_access_request/Network] 'please grant me vpn access.' | form: vpn, 'Remote access not authorised'

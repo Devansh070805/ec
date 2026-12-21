@@ -1,0 +1,70 @@
+{
+ "rows": {
+  "password_reset": {
+   "sim_h": 4.807888262966812,
+   "brief_h": 5,
+   "sim_wrong": 7.822330023497309,
+   "brief_wrong": 8,
+   "sim_repeat": 6.101720609414083,
+   "brief_repeat": 6
+  },
+  "vpn_access": {
+   "sim_h": 20.03564809741505,
+   "brief_h": 20,
+   "sim_wrong": 32.46056782334385,
+   "brief_wrong": 32,
+   "sim_repeat": 18.159831756046266,
+   "brief_repeat": 18
+  },
+  "laptop_performance": {
+   "sim_h": 21.778694820569456,
+   "brief_h": 22,
+   "sim_wrong": 23.433014354066987,
+   "brief_wrong": 24,
+   "sim_repeat": 21.004784688995215,
+   "brief_repeat": 21
+  },
+  "software_installation": {
+   "sim_h": 19.086253486254247,
+   "brief_h": 18,
+   "sim_wrong": 28.262406333945993,
+   "brief_wrong": 28,
+   "sim_repeat": 14.3362081153683,
+   "brief_repeat": 14
+  },
+  "travel_expense": {
+   "sim_h": 15.80564260819323,
+   "brief_h": 16,
+   "sim_wrong": 17.816999535531817,
+   "brief_wrong": 18,
+   "sim_repeat": 11.788202508128192,
+   "brief_repeat": 12
+  },
+  "finance_system_access": {
+   "sim_h": 32.97133133113182,
+   "brief_h": 30,
+   "sim_wrong": 33.619495984491834,
+   "brief_wrong": 35,
+   "sim_repeat": 19.2190528939352,
+   "brief_repeat": 20
+  },
+  "email_issue": {
+   "sim_h": 10.35901554560162,
+   "brief_h": 10,
+   "sim_wrong": 11.680587193115667,
+   "brief_wrong": 12,
+   "sim_repeat": 9.03568716780562,
+   "brief_repeat": 9
+  },
+  "other_unclear": {
+   "sim_h": 25.839899240294248,
+   "brief_h": 26,
+   "sim_wrong": 46.89087405850412,
+   "brief_wrong": 46,
+   "sim_repeat": 28.446312839376425,
+   "brief_repeat": 28
+  }
+ },
+ "weighted": 17.235296027163457,
+ "simple": 18.83554667405331
+}

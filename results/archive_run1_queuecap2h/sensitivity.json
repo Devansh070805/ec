@@ -1,0 +1,308 @@
+[
+ {
+  "title": "Classifier confidence gate",
+  "path": "pipeline.gate",
+  "rows": [
+   {
+    "value": 0.6,
+    "old": 22.744078950067482,
+    "new": 11.722367483126103,
+    "saving": 11.021711466941376,
+    "base": false
+   },
+   {
+    "value": 0.7,
+    "old": 22.744078950067482,
+    "new": 11.668230005083316,
+    "saving": 11.075848944984163,
+    "base": false
+   },
+   {
+    "value": 0.85,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": true
+   },
+   {
+    "value": 0.95,
+    "old": 22.744078950067482,
+    "new": 11.574061626026666,
+    "saving": 11.170017324040813,
+    "base": false
+   }
+  ]
+ },
+ {
+  "title": "Routing Lead minutes per ticket",
+  "path": "pipeline.routing_lead.minutes_per_ticket",
+  "rows": [
+   {
+    "value": 2.5,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": true
+   },
+   {
+    "value": 5,
+    "old": 22.744078950067482,
+    "new": 11.681663740739802,
+    "saving": 11.062415209327678,
+    "base": false
+   },
+   {
+    "value": 10,
+    "old": 22.744078950067482,
+    "new": 11.741223010413783,
+    "saving": 11.002855939653697,
+    "base": false
+   },
+   {
+    "value": 20,
+    "old": 22.744078950067482,
+    "new": 42.73692605386397,
+    "saving": -19.992847103796493,
+    "base": false
+   }
+  ]
+ },
+ {
+  "title": "Self-help success (x assumed rate)",
+  "path": "pipeline.selfhelp.success_scale",
+  "rows": [
+   {
+    "value": 0.0,
+    "old": 22.744078950067482,
+    "new": 14.207556305151202,
+    "saving": 8.536522644916278,
+    "base": false
+   },
+   {
+    "value": 0.5,
+    "old": 22.744078950067482,
+    "new": 12.87222906015166,
+    "saving": 9.871849889915822,
+    "base": false
+   },
+   {
+    "value": 1.0,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": true
+   },
+   {
+    "value": 1.5,
+    "old": 22.744078950067482,
+    "new": 10.469789772585884,
+    "saving": 12.274289177481599,
+    "base": false
+   }
+  ]
+ },
+ {
+  "title": "Employees who try self-help",
+  "path": "pipeline.selfhelp.attempt_prob",
+  "rows": [
+   {
+    "value": 0.4,
+    "old": 22.744078950067482,
+    "new": 12.400265002123618,
+    "saving": 10.343813947943865,
+    "base": false
+   },
+   {
+    "value": 0.65,
+    "old": 22.744078950067482,
+    "new": 11.967905307104067,
+    "saving": 10.776173642963414,
+    "base": false
+   },
+   {
+    "value": 0.85,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": true
+   },
+   {
+    "value": 1.0,
+    "old": 22.744078950067482,
+    "new": 11.308091440261741,
+    "saving": 11.435987509805738,
+    "base": false
+   }
+  ]
+ },
+ {
+  "title": "Expert score noise",
+  "path": "pipeline.expert.estimate_noise",
+  "rows": [
+   {
+    "value": 0.05,
+    "old": 22.744078950067482,
+    "new": 12.159645987220493,
+    "saving": 10.584432962846986,
+    "base": false
+   },
+   {
+    "value": 0.15,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": true
+   },
+   {
+    "value": 0.5,
+    "old": 22.744078950067482,
+    "new": 11.673871738419438,
+    "saving": 11.070207211648043,
+    "base": false
+   },
+   {
+    "value": 1.0,
+    "old": 22.744078950067482,
+    "new": 12.321597827025709,
+    "saving": 10.42248112304177,
+    "base": false
+   }
+  ]
+ },
+ {
+  "title": "Agent skill spread",
+  "path": "process.skill_sigma",
+  "rows": [
+   {
+    "value": 0.0,
+    "old": 22.9130715178859,
+    "new": 13.231558875828398,
+    "saving": 9.681512642057502,
+    "base": false
+   },
+   {
+    "value": 0.1,
+    "old": 22.916080931288633,
+    "new": 12.636911351169493,
+    "saving": 10.279169580119138,
+    "base": false
+   },
+   {
+    "value": 0.25,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": true
+   },
+   {
+    "value": 0.4,
+    "old": 22.46331320303265,
+    "new": 10.250272231630781,
+    "saving": 12.21304097140187,
+    "base": false
+   }
+  ]
+ },
+ {
+  "title": "Reminder works (share)",
+  "path": "pipeline.approval_new.reminder_resp_prob",
+  "rows": [
+   {
+    "value": 0.0,
+    "old": 22.744078950067482,
+    "new": 12.055867202284517,
+    "saving": 10.688211747782965,
+    "base": false
+   },
+   {
+    "value": 0.2,
+    "old": 22.744078950067482,
+    "new": 11.861424709701037,
+    "saving": 10.882654240366442,
+    "base": false
+   },
+   {
+    "value": 0.45,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": true
+   },
+   {
+    "value": 0.7,
+    "old": 22.744078950067482,
+    "new": 11.382146572049491,
+    "saving": 11.36193237801799,
+    "base": false
+   }
+  ]
+ },
+ {
+  "title": "Hand-off wait after wrong team (h)",
+  "path": "process.handoff_h",
+  "rows": [
+   {
+    "value": 1.5,
+    "old": 19.99200731182281,
+    "new": 11.547970230886119,
+    "saving": 8.44403708093669,
+    "base": false
+   },
+   {
+    "value": 3.0,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": true
+   },
+   {
+    "value": 6.0,
+    "old": 28.382882147103196,
+    "new": 11.683924548011788,
+    "saving": 16.698957599091408,
+    "base": false
+   },
+   {
+    "value": 9.0,
+    "old": 33.993682170805954,
+    "new": 11.812548795938607,
+    "saving": 22.18113337486735,
+    "base": false
+   }
+  ]
+ },
+ {
+  "title": "Repeat reduction from close-the-loop",
+  "path": "pipeline.closeloop.repeat_reduction",
+  "rows": [
+   {
+    "value": 0.0,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": false
+   },
+   {
+    "value": 0.15,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": true
+   },
+   {
+    "value": 0.3,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": false
+   },
+   {
+    "value": 0.5,
+    "old": 22.744078950067482,
+    "new": 11.628429672832965,
+    "saving": 11.115649277234516,
+    "base": false
+   }
+  ]
+ }
+]

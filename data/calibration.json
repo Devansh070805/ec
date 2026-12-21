@@ -1,0 +1,39 @@
+{
+ "approval_scale": 0.93447265625,
+ "software_install_factor": 0.4294921875,
+ "work_hours": {
+  "password_reset": 0.3313104521843799,
+  "account_locked": 0.4284816751999372,
+  "mfa_problem": 0.8208803167876969,
+  "password_expired_remote": 0.6678107716840234,
+  "vpn_cannot_connect": 1.0334666160854509,
+  "vpn_certificate_error": 1.6824668037123325,
+  "vpn_slow_or_drops": 2.6117572998701792,
+  "vpn_access_request": 0.5,
+  "wifi_office_issue": 2.3765823134653257,
+  "laptop_slow": 4.9360895684970645,
+  "laptop_hardware_fault": 10.376634617738418,
+  "software_install_request": 0.7,
+  "software_update_failure": 1.3545315127096411,
+  "vpn_client_issue": 0.781986260425248,
+  "finance_access_request": 0.6,
+  "expense_report_error": 3.057920348971547,
+  "travel_reimbursement": 4.6342429483132985,
+  "finance_app_error": 1.9676192744679881,
+  "email_sync_issue": 1.275041857903188,
+  "mailbox_full": 0.4600769644735974,
+  "calendar_meeting_issue": 1.1438411930926764,
+  "shared_mailbox_access": 0.5,
+  "how_to_question": 2.6065465103983416,
+  "meeting_room_av": 10.1118718506033,
+  "peripheral_request": 2.933189071417636
+ },
+ "agents": [
+  37,
+  59,
+  238,
+  172,
+  45,
+  163
+ ]
+}

@@ -1,0 +1,4 @@
+hard-mode classifier on held-out tickets: {'accuracy': 0.882, 'auto_share': 0.673, 'auto_accuracy': 0.979, 'low_conf_accuracy': 0.68}
+hard rep 0: pilot 22.5 -> 10.7 h, wrong-team 2.3%, auto-routed 55%, Routing Lead sees 832/week (wait 0.22 h)
+hard rep 1: pilot 23.1 -> 10.9 h, wrong-team 2.3%, auto-routed 55%, Routing Lead sees 856/week (wait 0.20 h)
+hard rep 2: pilot 22.9 -> 11.1 h, wrong-team 2.7%, auto-routed 55%, Routing Lead sees 846/week (wait 0.21 h)

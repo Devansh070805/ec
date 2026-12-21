@@ -1,0 +1,219 @@
+{
+ "degrade_from_live_week": 3,
+ "share": 0.4,
+ "trigger_week": 3,
+ "unresolved_trigger_week": null,
+ "healthy": [
+  {
+   "live_week": 1,
+   "hand_check_acc": 0.98,
+   "old": 22.94531849316986,
+   "treated": 10.192883923438417,
+   "control": 23.708039924249732,
+   "open_treated": 0.07906976744186046,
+   "open_control": 0.17455621301775148,
+   "wrong_treated": 0.010232558139534883
+  },
+  {
+   "live_week": 2,
+   "hand_check_acc": 1.0,
+   "old": 22.972778678216926,
+   "treated": 9.848146239998007,
+   "control": 26.598219694944582,
+   "open_treated": 0.07747395833333333,
+   "open_control": 0.191044776119403,
+   "wrong_treated": 0.0107421875
+  },
+  {
+   "live_week": 3,
+   "hand_check_acc": 0.98,
+   "old": 22.941481227577682,
+   "treated": 9.701348940168904,
+   "control": 25.468647390593375,
+   "open_treated": 0.06838709677419355,
+   "open_control": 0.18397626112759644,
+   "wrong_treated": 0.01
+  },
+  {
+   "live_week": 4,
+   "hand_check_acc": 0.98,
+   "old": 23.02354020381474,
+   "treated": 10.62595064239086,
+   "control": 22.22738939480542,
+   "open_treated": 0.08356460067838421,
+   "open_control": 0.15294117647058825,
+   "wrong_treated": 0.013259327782917052
+  },
+  {
+   "live_week": 5,
+   "hand_check_acc": 0.98,
+   "old": 22.76690018474321,
+   "treated": 9.445458079364952,
+   "control": 26.41778995822183,
+   "open_treated": 0.06920415224913495,
+   "open_control": 0.19035532994923857,
+   "wrong_treated": 0.0106951871657754
+  },
+  {
+   "live_week": 6,
+   "hand_check_acc": 1.0,
+   "old": 23.95656858813864,
+   "treated": 11.547322038759612,
+   "control": 23.961251165544393,
+   "open_treated": 0.09506697157791572,
+   "open_control": 0.17105263157894737,
+   "wrong_treated": 0.01110748121528912
+  }
+ ],
+ "broken": [
+  {
+   "live_week": 1,
+   "hand_check_acc": 0.98,
+   "old": 22.94531849316986,
+   "treated": 10.192883923438417,
+   "control": 23.708039924249732,
+   "open_treated": 0.07906976744186046,
+   "open_control": 0.17455621301775148,
+   "wrong_treated": 0.010232558139534883
+  },
+  {
+   "live_week": 2,
+   "hand_check_acc": 1.0,
+   "old": 22.972778678216926,
+   "treated": 9.849250626710772,
+   "control": 26.725455170916973,
+   "open_treated": 0.07747395833333333,
+   "open_control": 0.191044776119403,
+   "wrong_treated": 0.0107421875
+  },
+  {
+   "live_week": 3,
+   "hand_check_acc": 0.5,
+   "old": 22.941481227577682,
+   "treated": 16.850672821692868,
+   "control": 25.201249764996643,
+   "open_treated": 0.11483870967741935,
+   "open_control": 0.17804154302670624,
+   "wrong_treated": 0.397741935483871
+  },
+  {
+   "live_week": 4,
+   "hand_check_acc": 0.54,
+   "old": 23.02354020381474,
+   "treated": 16.963303472973728,
+   "control": 22.898580369879173,
+   "open_treated": 0.12210915818686402,
+   "open_control": 0.16470588235294117,
+   "wrong_treated": 0.4024051803885291
+  },
+  {
+   "live_week": 5,
+   "hand_check_acc": 0.48,
+   "old": 22.76690018474321,
+   "treated": 16.238528890957227,
+   "control": 25.826220237438225,
+   "open_treated": 0.11292859389745202,
+   "open_control": 0.18781725888324874,
+   "wrong_treated": 0.39540736080528466
+  },
+  {
+   "live_week": 6,
+   "hand_check_acc": 0.5,
+   "old": 23.95656858813864,
+   "treated": 17.833961163256507,
+   "control": 23.75640200422645,
+   "open_treated": 0.1355766089513231,
+   "open_control": 0.16776315789473684,
+   "wrong_treated": 0.402156158118262
+  }
+ ],
+ "paused": [
+  {
+   "live_week": 1,
+   "hand_check_acc": 0.98,
+   "old": 22.94531849316986,
+   "treated": 10.192883923438417,
+   "control": 23.708039924249732,
+   "open_treated": 0.07906976744186046,
+   "open_control": 0.17455621301775148,
+   "wrong_treated": 0.010232558139534883
+  },
+  {
+   "live_week": 2,
+   "hand_check_acc": 1.0,
+   "old": 22.972778678216926,
+   "treated": 9.849250626710772,
+   "control": 26.725455170916973,
+   "open_treated": 0.07747395833333333,
+   "open_control": 0.191044776119403,
+   "wrong_treated": 0.0107421875
+  },
+  {
+   "live_week": 3,
+   "hand_check_acc": 0.5,
+   "old": 22.941481227577682,
+   "treated": 16.87387239000283,
+   "control": 25.135077242601827,
+   "open_treated": 0.11483870967741935,
+   "open_control": 0.17804154302670624,
+   "wrong_treated": 0.397741935483871
+  },
+  {
+   "live_week": 4,
+   "hand_check_acc": null,
+   "old": NaN,
+   "treated": 22.925547704325016,
+   "control": 22.925547704325016,
+   "open_treated": NaN,
+   "open_control": 0.1574099916271281,
+   "wrong_treated": NaN
+  },
+  {
+   "live_week": 5,
+   "hand_check_acc": null,
+   "old": NaN,
+   "treated": 23.235541981340162,
+   "control": 23.235541981340162,
+   "open_treated": NaN,
+   "open_control": 0.1561712846347607,
+   "wrong_treated": NaN
+  },
+  {
+   "live_week": 6,
+   "hand_check_acc": null,
+   "old": NaN,
+   "treated": 23.901808435142353,
+   "control": 23.901808435142353,
+   "open_treated": NaN,
+   "open_control": 0.17295690936106983,
+   "wrong_treated": NaN
+  }
+ ],
+ "severity": [
+  {
+   "share": 0.0,
+   "new_h": 10.324056555888223,
+   "old_h": 23.16545854105166
+  },
+  {
+   "share": 0.2,
+   "new_h": 13.536976800283801,
+   "old_h": 23.16545854105166
+  },
+  {
+   "share": 0.4,
+   "new_h": 16.964246791320264,
+   "old_h": 23.16545854105166
+  },
+  {
+   "share": 0.7,
+   "new_h": 22.005188643040956,
+   "old_h": 23.16545854105166
+  },
+  {
+   "share": 1.0,
+   "new_h": 27.54152455674921,
+   "old_h": 23.16545854105166
+  }
+ ]
+}
